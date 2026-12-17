@@ -84,6 +84,7 @@ tooling/            build (esbuild + tsc + API Extractor), shared Vitest config,
 - [Engram](docs/ENGRAM.md)
 - [Spec-driven development](docs/SPEC-DRIVEN-DEVELOPMENT.md)
 - [GitHub Spec Kit](docs/SPEC-KIT.md)
+- [Roadmap](docs/ROADMAP.md)
 
 ### Additional documentation
 
